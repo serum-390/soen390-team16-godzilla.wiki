@@ -82,7 +82,7 @@ Guide](https://google.github.io/styleguide/jsguide.html).
 The project contains a pull request template
 ([`pull_request_template.md`](https://github.com/Serum-390/godzilla/blob/main/.github/pull_request_template.md)).
 The template is not strictly enforced, contributors are free to author their PRs
-in the most effective way possible. The template suggests to at least 3 items in
+in the most effective way possible. The template suggests to have at least 3 items in
 your PR:
 
 1. Description
