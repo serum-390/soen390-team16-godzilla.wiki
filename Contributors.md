@@ -88,7 +88,7 @@ your PR:
 1. Description
     - A description of the changes made.
 2. Link to work items (GitHub issues)
-    - A hyperlink to the work item(s) addressed by the PR.
+    - A hyperlink to the work item(s) addressed by the PR (GitHub will render `#<NUMBER>` as a hyperlink, e.g.: `#1` for referencing issue #1)
     - If the PR is meant to close an issue, use a closing keyword like so:
 
         ```markdown
