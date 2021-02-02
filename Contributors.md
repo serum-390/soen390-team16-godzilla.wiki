@@ -1,5 +1,3 @@
-# Contributors
-
 This wiki page outlines coding standards, style guides, and development tools
 used to enforce clean and well documented code for the `godzilla` project.
 
