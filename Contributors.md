@@ -21,6 +21,10 @@ languages). Forcing your code to conform to SonarLint's rules will ensure that
 you are always writing code backed by the most up-to-date coding practices. It
 will make your code a lot cleaner and more correct.
 
+### Indentation (4 spaces)
+
+4 spaces is a pretty typical standard indentation for Java code, so let's stick to that.
+
 ### Style Guide
 
 Other than the golden rule and using SonarLint, we will use as a general guide the
@@ -45,6 +49,10 @@ applies:
 ESLint is a linter for JavaScript. It is highly recommended to use ESLint with
 your IDE for this project. The default config will do just fine - it will
 enforce a sane JavaScript coding style.
+
+### Indentation (2 spaces)
+
+Because we are writing a lot of JSX (React markup-like syntax), there is a lot of nesting of elements. So in this case it is best to use 2-space tabs.
 
 ### Style Guide
 
