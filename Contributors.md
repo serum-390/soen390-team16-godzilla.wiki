@@ -1,5 +1,4 @@
-This wiki page outlines coding standards, style guides, and development tools
-used to enforce clean and well documented code for the `godzilla` project.
+This wiki page outlines the etiquette for making contributions to the project, including coding standards, style guides, and development tools used to enforce clean and well documented code for the `godzilla` project, as well as how to make PRs.
 
 ## Java
 
