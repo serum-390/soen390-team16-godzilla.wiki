@@ -29,8 +29,6 @@ There isn't a strict enforcement of the rules in this style guide (the SonarLint
 rules are more important), but we will refer to it from time to time for further
 guidance.
 
--------------------------------------------------------------------------------
-
 ## JavaScript
 
 #### *For contributing to the JavaScript parts of the codebase, please install ESLint in your IDE*
@@ -55,8 +53,6 @@ enough to ensure clean code. Still, as a reference style guide for JavaScript,
 we may refer to the [Google JavaScript Style
 Guide](https://google.github.io/styleguide/jsguide.html).
 
--------------------------------------------------------------------------------
-
 ## Installing Linters
 
 ### VS Code
@@ -72,8 +68,6 @@ Guide](https://google.github.io/styleguide/jsguide.html).
   <https://www.sonarlint.org/intellij>
 - Configure your IDE for use with ESLint:
   <https://www.jetbrains.com/help/idea/eslint.html#ws_js_eslint_activate>
-
--------------------------------------------------------------------------------
 
 ## Pull Requests
 
