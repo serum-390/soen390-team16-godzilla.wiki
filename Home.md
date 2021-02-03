@@ -159,9 +159,7 @@ cd docker/
 # Run the shell script
 ./build-and-run.sh
 
-# Otherwise, below are the individual commands needed to build the docker image
-
-# In project root:
+# Otherwise, below are the individual commands needed to build the docker. In project root:
 
 # Build the jar file for the project
 ./mvnw clean package
