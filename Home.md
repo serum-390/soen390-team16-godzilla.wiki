@@ -49,8 +49,6 @@ it is recommended to use the development React server.***
 ***TL;DR: I recommend running the Spring Boot app seperately from the React app
 during development.***
 
----
-
 ## Installing Prerequisites
 
 Most of the tools are easy to install, but there are a few that deserve some
@@ -103,8 +101,6 @@ it manually on your machine.
 3. Add the `bin` directory to your `PATH` environment variable just like you did
    with Java.
 
----
-
 ## Development Workflow
 
 The best way to develop using both Spring and React is to spin up the Spring app
@@ -150,7 +146,32 @@ This server is much more convenient for development. It has "hot reload", so
 when you make changes to the JavaScript code, you can simply save the file and
 reload the page in your browser to test out your changes.
 
----
+## Docker
+
+You can also build the Docker image using the shell script included in the repo. It is a bash script - you can run it on Windows if you have WSL installed, or you can simply copy the commands in the script to run the docker commands manually.
+
+To build the docker image:
+
+```bash
+# Navigate to the `docker` dir in project root
+cd docker/
+
+# Run the shell script
+./build-and-run.sh
+
+# Otherwise, below are the individual commands needed to build the docker image
+
+# In project root:
+
+# Build the jar file for the project
+./mvnw clean package
+
+# Build the docker image
+docker build --tag ghcr.io/serum-390/godzilla:latest -f docker/godzilla.dockerfile ./
+
+# Spin up a docker container 
+docker run -d --name godzilla-container -p 0.0.0.0:8080:8080 ghcr.io/serum-390/godzilla:latest
+```
 
 ## FAQ
 
