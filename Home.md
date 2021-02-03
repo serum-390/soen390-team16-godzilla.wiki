@@ -42,7 +42,7 @@ To make a production build of the app, do the following:
    `java -jar target/godzilla-<VERSION>.jar`
 
 ***The above is too clunky for a development workflow. When you are developing,
-it is recommended to use the development React server.***
+it is recommended to use the development React server and the LiveReload Spring server***
 
 ***For a much better development experience, check out [Development Workflow](#Development-Workflow)***
 
