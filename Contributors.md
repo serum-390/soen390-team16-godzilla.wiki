@@ -1,3 +1,7 @@
+***NEW: We added Project Lombok as dependency to the project, so please configure
+your IDE accordingly. Check out the
+[Project Lombok section of this page](#Project-Lombok).***
+
 This wiki page outlines the etiquette for making contributions to the project, including coding standards, style guides, and development tools used to enforce clean and well documented code for the `godzilla` project, as well as how to make PRs.
 
 ## Java
@@ -97,3 +101,23 @@ your PR:
         Closes #90
         ```
 3. Steps for reviewers to test your code.
+
+## Project Lombok
+
+We added Project Lombok as a dependency to the project. This library uses
+annotations to automatically create various methods in some of our classes. For
+example, Lombok can be used for automatically creating getters and setters for
+classes.
+
+Your IDE will complain that it cannot find these getters - but Lombok is well
+supported in all IDEs through an extension:
+
+### Lombok: vscode
+
+Please install the Lombok Annotations Support for VS Code extension:
+<https://marketplace.visualstudio.com/items?itemName=GabrielBB.vscode-lombok>
+
+### Lombok: IntelliJ
+
+Please install the plugin according to these instructions:
+<https://projectlombok.org/setup/intellij>

@@ -1,5 +1,9 @@
 # Quickstart
 
+***NEW: We added Project Lombok as dependency to the project, so please configure
+your IDE accordingly. For more information, check out
+[Project Lombok](https://github.com/Serum-390/godzilla/wiki/Contributors#Project-Lombok).***
+
 ## Prerequisites
 
 \*For information on how to install prerequisites, checkout the
