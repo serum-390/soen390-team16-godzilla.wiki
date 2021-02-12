@@ -1,6 +1,11 @@
-<img src="./images/logo-and-name.png"
+<!-- <img src="./images/logo-and-name.png"
      alt="GODZILLA"
-     style="height: 75px;" />
+     style="height: 75px;" /> -->
+
+<img src="./images/name-logo-min.png"
+     alt="GODZILLA"
+     style="height: 40px;" />
+
 
   * [Home](./Home)
   * [Contributors](./Contributors)
