@@ -36,7 +36,7 @@ Beans***
 Beans are the core parts of your application. The Spring IoC container manages
 the entire lifecycle of beans. The only thing we do is define beans for the
 container to manage. Beans are regular Java objects. The thing that makes them
-beans is that they are managed by Spring, rather than by us.Beans have
+beans is that they are managed by Spring, rather than by us. Beans have
 *dependencies* - other beans that they work with to deliver some functionality.
 
 Many of the Spring annotations will result in a bean being created:
