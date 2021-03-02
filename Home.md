@@ -9,7 +9,7 @@ your IDE accordingly. For more information, check out
 \*For information on how to install prerequisites, checkout the
 [Installing Prerequisites](#Installing-Prerequisites) section below.
 
-***IMPORTANT: the app needs a postgres database to connect to. By default, it will try `localhost:5432`. You can configure the database connection via the environment variables: `DB_HOST`, `DB_PORT`, `DB_USERNAME`, `DB_PASSWORD`***
+***IMPORTANT: the app needs a postgres database to connect to. You can spin up a fresh database with the correct configuration by using the `docker-compose.yml` file present in the root directory of the project. By default, it will try `localhost:5432`. You can configure the database connection via the environment variables: `DB_HOST`, `DB_PORT`, `DB_USERNAME`, `DB_PASSWORD`***
 
 - [Docker](https://docs.docker.com/get-docker/): Used for developing container
   images, and running containers. If you have Docker, then you don't even need
