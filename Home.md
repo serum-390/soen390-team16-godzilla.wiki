@@ -42,7 +42,7 @@ docker pull ghcr.io/serum-390/godzilla
 docker-compose up -d
 
 # Run the app
-docker run --name godzilla -d -p 8080:8080 --network  godzilla_network  -e DB_HOST=postgres ghcr.io/serum-390/god
+docker run --name godzilla -d -p 8080:8080 --network  godzilla_network  -e DB_HOST=postgres ghcr.io/serum-390/godzilla
 ``` 
 
 To make a production build of the app, do the following:
