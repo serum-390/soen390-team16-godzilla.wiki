@@ -32,6 +32,19 @@ your IDE accordingly. For more information, check out
 
 ## Steps
 
+To spin up the app in docker, run the following commands in the root directory of the project:
+
+```bash
+# Grab the latest image
+docker pull ghcr.io/serum-390/godzilla
+
+# Spin up postgres
+docker-compose up -d
+
+# Run the app
+docker run --name godzilla -d -p 8080:8080 --network  godzilla_network  -e DB_HOST=postgres ghcr.io/serum-390/god
+``` 
+
 To make a production build of the app, do the following:
 
 1. Install Git, Java 11, Maven, Node.js, Yarn, and Docker (see below for
