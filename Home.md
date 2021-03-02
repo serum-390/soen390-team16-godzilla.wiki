@@ -9,7 +9,7 @@ your IDE accordingly. For more information, check out
 \*For information on how to install prerequisites, checkout the
 [Installing Prerequisites](#Installing-Prerequisites) section below.
 
-***IMPORTANT: the app needs a postgres database to connect to. You can spin up a fresh database with the correct configuration by using the `docker-compose.yml` file present in the root directory of the project: `docker-compose up -d` this will spin up a PostgreSQL instance on localhost:5432. By default, the app will try to connect to `localhost:5432`. You can configure the database connection via the environment variables: `DB_HOST`, `DB_PORT`, `DB_USERNAME`, `DB_PASSWORD. Any postgres database should work, as long as it has a DB named "godzilla" in it`***
+***IMPORTANT: the app needs a postgres database to connect to. You can spin up a fresh database with the correct configuration by using the `docker-compose.yml` file present in the root directory of the project: `docker-compose up -d` this will spin up a PostgreSQL instance on localhost:5432. By default, the app will try to connect to `localhost:5432`. You can configure the database connection via the environment variables: `DB_HOST`, `DB_PORT`, `DB_USERNAME`, `DB_PASSWORD`. Any postgres database should work, as long as it has a DB named "godzilla" in it***
 
 - [Docker](https://docs.docker.com/get-docker/): Used for developing container
   images, and running containers. If you have Docker, then you don't even need
