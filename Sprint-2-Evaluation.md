@@ -110,27 +110,17 @@ Example:
 
 ## 2.10. Source code checklist
 
-- [] Quality of source code reviews - No code quality implementation
-
+- [ ] Quality of source code reviews - No code quality implementation
 - [x] correct use of design patterns - Multiple design patterns are in use, but no explanation or justification.
-
-- [] respect to code conventions - Have coding convention, but not following with fully.
-
-- [] design quality as measured by number of classes/packages, module size, coupling, cohesion - None
-
+- [ ] respect to code conventions - Have coding convention, but not following with fully.
+- [ ] design quality as measured by number of classes/packages, module size, coupling, cohesion - None
 - [x] quality of source code documentation - Good source code documentation, but poor SAD
-
 - [x] refactoring activity documented in 
  commit messages - ok
-
 - [x] quality/detail of commit messages - okay
-
 - [x] use of feature branches - ok
-
 - [x] atomic commits - ok
-
-- [x] linking of commits to bug reports/
- features - ok
+- [x] linking of commits to bug reports/features - ok
 
 # 3. Marks
 
