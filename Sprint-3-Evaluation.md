@@ -1,6 +1,3 @@
-Sprint 3 Evaluation
----
-
 # 1. What you did well (in addition to the last sprint)
 
 ## 1.1. General
